@@ -1,5 +1,5 @@
 import os,json
 number,rows=json.load(open('/input/'+os.listdir('/input')[0])).values()
-rows=[x for x in rows if x>.1]
+rows=[n for n in rows if n>.1]
 p=len(rows)>>2
 json.dump(dict(label='insufficient_data no_change spike_recovery step_stable sustained_rise'.split()[(sum(rows[p:][p:][p:][:p])>1.2*sum(rows[p:][p:][:p]))+(sum(rows[p:][p:][p:][:p])>1.2*sum(rows[p>>1:][:p]))+(sum(rows[p:][p:][:p])>1.2*sum(rows[p>>1:][:p]))+(p>8)],onset_time=sum(rows[p:][p:][:p])>1.2*sum(rows[p>>1:][:p]) and number[sum(x*p<1.2*sum(rows[p:][:p]) for x in rows)*len(number)//len(rows)-1] or None),open('/output/'+os.listdir('/input')[0][:-2]+'out','w'))
